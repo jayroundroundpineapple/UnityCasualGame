@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30eec3b7d657144e5a28be95e99b4fd8, type: 3}
+  m_Name: SDKConfig
+  m_EditorClassIdentifier: 
+  appKey: YEVAEJVD80258843
+  sdkVersion: 1.1.0
+  baseUrl: https://dn.klondikesolitairecard.com/k3/
+  maxSdkKey: F3P2oCEaealcb01ps21OBJVDnU2Cmx8ApK3i98xATZ7z0WQ5OIdkTuvmoB23bAOcDthJQBofIB4CkUKbSzh4yt
+  IOSmaxSdkKey: 1111
+  rewardAdUnitId: d8c084741528cb54
+  IOSRewardAdUnitId: 1111
+  appOpenAdUnitId: 
+  IOSAppOpenAdUnitId: 1111
+  interstitialAdUnitId: bbec598a367a8e20
+  IOSInterstitialAdUnitId: 1111
+  bannerAdUnitId: af0a1431c2a367fd
+  IOSBannerAdUnitId: 1111
+  testDeviceIds:
+  - 94c37467-ea7b-4d3a-a7c6-9c1c40ddef03
+  appsFlyerDevKey: 9TkZKUZ6BEVks9s7cwaxoV
+  IOSAppsFlyerDevKey: 1111
+  appsFlyerAppId: com.solitaire.classicgame.patience
+  IOSAppsFlyerAppId: com.solitaire.classicgame.patience
